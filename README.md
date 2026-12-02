@@ -25,8 +25,9 @@ Replace `<skill-name>` with the skill you want to install:
 npx skills@latest add daviddomain/context-relay
 npx skills@latest add daviddomain/design-agent-task-with-acd
 npx skills@latest add daviddomain/make-it-click
-npx skills@latest add daviddomain/pr-test-plan
 ```
+
+Install `pr-test-plan` from this collection with `npx skills@latest add daviddomain/skills --skill pr-test-plan`.
 
 Restart Codex or reload the skill list after installation so the new skills are detected.
 
